@@ -10,66 +10,130 @@
   >
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="site-home">
-  <div class="page-shell">
-    <header class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">PocketProject</p>
-        <h1>Plan work before it becomes a project.</h1>
-        <p class="lede">
-          PocketProject is an iOS-first workspace for taking work through a structured path:
-          Idea, Candidate Project, and Project.
-        </p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="marketing/">Marketing Page</a>
-          <a class="button button-secondary" href="support/">Support Page</a>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand-link" href="./">
+          <span class="brand-badge" aria-hidden="true">PP</span>
+          <span class="brand-name">PocketProject</span>
+        </a>
+        <div class="nav-links">
+          <a class="nav-link" href="marketing/">Marketing</a>
+          <a class="nav-link" href="support/">Support</a>
+          <a class="nav-link" href="privacy/">Privacy</a>
+          <a class="button button-secondary" href="https://github.com/burakdinler/PocketProjectPages">GitHub</a>
         </div>
-      </div>
-      <div class="hero-panel">
-        <div class="stage-card">
-          <span class="stage-label">01</span>
-          <strong>Idea</strong>
-          <p>Capture the problem, expected value, design direction, notes, sources, and files.</p>
-        </div>
-        <div class="stage-card">
-          <span class="stage-label">02</span>
-          <strong>Candidate Project</strong>
-          <p>Review research, define scope, outline budget, identify resources, and prepare a recommendation.</p>
-        </div>
-        <div class="stage-card">
-          <span class="stage-label">03</span>
-          <strong>Project</strong>
-          <p>Plan tasks, milestones, dependencies, budget, time, reports, and a lightweight timeline.</p>
-        </div>
-      </div>
+      </nav>
     </header>
 
-    <main class="content-grid">
-      <section class="content-card">
-        <p class="section-kicker">For App Store Connect</p>
-        <h2>Ready-to-use URLs</h2>
-        <ul class="link-list">
-          <li>
-            <span>Support URL</span>
-            <a href="support/">/support/</a>
-          </li>
-          <li>
-            <span>Marketing URL</span>
-            <a href="marketing/">/marketing/</a>
-          </li>
-        </ul>
+    <main class="home-main">
+      <section class="hero-block">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Planning Before Execution</p>
+            <h1 class="display-title">Plan work before it becomes a project.</h1>
+            <p class="lede">
+              PocketProject is an iOS-first, local-first workspace for moving work through a
+              structured maturity path: Idea, Candidate Project, and Project.
+            </p>
+            <div class="action-row">
+              <a class="button button-primary" href="marketing/">Open Marketing URL</a>
+              <a class="button button-secondary" href="support/">Open Support URL</a>
+            </div>
+            <div class="meta-row">
+              <span class="meta-chip">App Store Ready URLs</span>
+              <span class="meta-chip">Local-First</span>
+              <span class="meta-chip">iOS Planning Workspace</span>
+            </div>
+          </div>
+
+          <aside class="hero-side" aria-label="Lifecycle summary">
+            <div class="stage-list">
+              <article class="stage-item">
+                <span>Stage 01</span>
+                <strong>Idea</strong>
+                <p>Capture the problem, expected value, design direction, notes, sources, and files.</p>
+              </article>
+              <article class="stage-item">
+                <span>Stage 02</span>
+                <strong>Candidate Project</strong>
+                <p>Review research, define scope, outline budget, identify resources, and prepare a recommendation.</p>
+              </article>
+              <article class="stage-item">
+                <span>Stage 03</span>
+                <strong>Project</strong>
+                <p>Plan tasks, milestones, dependencies, budget, time, reports, and a lightweight timeline.</p>
+              </article>
+            </div>
+          </aside>
+        </div>
       </section>
 
-      <section class="content-card">
-        <p class="section-kicker">Current Scope</p>
-        <h2>Built for structured planning</h2>
-        <p>
-          The current app supports lifecycle promotion, research notes, sources, files, project tasks,
-          schedule planning, dependencies, budget items, time entries, reporting, reminders,
-          archive, local backups, and Jira or MS Project import and export workflows.
-        </p>
+      <section class="home-grid" aria-label="Featured pages">
+        <article class="home-card">
+          <div class="meta-row">
+            <span class="meta-chip">Marketing URL</span>
+            <span class="meta-chip">Featured Page</span>
+          </div>
+          <h2>Product positioning, feature story, and App Store-facing overview.</h2>
+          <p>
+            Use the marketing page when you need a clean public explanation of what PocketProject
+            is, what makes it different, and who it fits.
+          </p>
+          <a class="card-link" href="marketing/">Visit /marketing/</a>
+        </article>
+
+        <article class="home-card">
+          <div class="meta-row">
+            <span class="meta-chip">Support URL</span>
+            <span class="meta-chip">GitHub Issues First</span>
+          </div>
+          <h2>Support guidance, troubleshooting notes, and GitHub-based issue intake.</h2>
+          <p>
+            Use the support page for GitHub issue intake, FAQ-style answers, troubleshooting steps,
+            and the public support flow for the current build.
+          </p>
+          <a class="card-link" href="support/">Visit /support/</a>
+        </article>
+
+        <article class="home-card">
+          <div class="meta-row">
+            <span class="meta-chip">Privacy Policy URL</span>
+            <span class="meta-chip">Local-First Scope</span>
+          </div>
+          <h2>Privacy details for on-device storage, notifications, and user-controlled exports.</h2>
+          <p>
+            Use the privacy page as the App Store Privacy Policy URL. It documents the current
+            build's local-first behavior, notification usage, imported files, backups, and contact
+            path through GitHub Issues.
+          </p>
+          <a class="card-link" href="privacy/">Visit /privacy/</a>
+        </article>
+      </section>
+
+      <section class="stats-grid" aria-label="Product snapshot">
+        <article class="home-stat">
+          <span class="stat-label">Lifecycle</span>
+          <span class="stat-value">3 Stages</span>
+          <p>Idea, Candidate Project, and Project keep discovery and execution connected.</p>
+        </article>
+        <article class="home-stat">
+          <span class="stat-label">Planning Scope</span>
+          <span class="stat-value">End To End</span>
+          <p>Research, notes, files, tasks, dependencies, budget, time, archive, and reporting.</p>
+        </article>
+        <article class="home-stat">
+          <span class="stat-label">Support Path</span>
+          <span class="stat-value">GitHub Issues</span>
+          <p>Public issue tracking is the support path for support requests and privacy questions.</p>
+        </article>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <p>Use <a href="support/">/support/</a> as the App Store Support URL, <a href="marketing/">/marketing/</a> as the App Store Marketing URL, and <a href="privacy/">/privacy/</a> as the App Store Privacy Policy URL.</p>
+    </footer>
   </div>
 </body>
 </html>

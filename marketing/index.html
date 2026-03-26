@@ -11,106 +11,147 @@
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <div class="page-shell">
-    <header class="page-header">
-      <a class="brand-mark" href="../">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">PocketProject</span>
-      </a>
-      <nav class="nav-row" aria-label="Page navigation">
-        <a class="button button-secondary" href="../support/">Support</a>
-        <a class="button button-primary" href="https://github.com/burakdinler/PocketProjectPages">GitHub</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand-link" href="../">
+          <span class="brand-badge" aria-hidden="true">PP</span>
+          <span class="brand-name">PocketProject</span>
+        </a>
+        <div class="nav-links">
+          <a class="nav-link" href="../support/">Support</a>
+          <a class="nav-link" href="../privacy/">Privacy</a>
+          <a class="button button-secondary" href="https://github.com/burakdinler/PocketProjectPages">GitHub</a>
+        </div>
       </nav>
     </header>
 
-    <main>
-      <section class="page-hero">
-        <p class="eyebrow">Marketing</p>
-        <h1>From early signal to executable project.</h1>
-        <p class="lede">
-          PocketProject is a local-first iOS workspace for teams of one and planners who need to
-          shape ideas before they commit to execution.
-        </p>
-        <p class="note-bar">
-          Most project tools start after approval. PocketProject starts earlier, so research,
-          rationale, budget context, files, and task planning stay connected from the beginning.
-        </p>
-      </section>
-
-      <section class="page-section">
-        <p class="section-kicker">Positioning</p>
-        <h2>A project manager for work that is not ready to be a project yet</h2>
-        <p>
-          PocketProject organizes planning around a clear maturity path:
-          Idea, Candidate Project, and Project.
-          Each stage adds the right amount of structure without forcing the same level of detail too early.
-        </p>
-      </section>
-
-      <section class="page-section">
-        <p class="section-kicker">Core Features</p>
-        <h2>What PocketProject does</h2>
-        <div class="feature-grid">
-          <article class="feature-card">
-            <strong>Lifecycle Workflow</strong>
-            <p>Promote work from Idea to Candidate Project to Project with explicit readiness checks and preserved context.</p>
-          </article>
-          <article class="feature-card">
-            <strong>Research And Sources</strong>
-            <p>Keep notes, evidence, files, and design thinking attached to the work item instead of scattering them across separate tools.</p>
-          </article>
-          <article class="feature-card">
-            <strong>Tasks And Milestones</strong>
-            <p>Break approved work into tasks and subtasks, track milestones, and review execution progress inside the same workspace.</p>
-          </article>
-          <article class="feature-card">
-            <strong>Timeline And Dependencies</strong>
-            <p>Use planned dates, dependency links, and a lightweight Gantt-style timeline to see how delivery work fits together.</p>
-          </article>
-          <article class="feature-card">
-            <strong>Budget And Time</strong>
-            <p>Track budget items, category totals, manual time entries, and project summaries while the work is still being shaped and executed.</p>
-          </article>
-          <article class="feature-card">
-            <strong>Planner And Reporting</strong>
-            <p>Review reminders, project load, resource pressure, status reporting, workspace summaries, and archive behavior in one app.</p>
-          </article>
+    <main class="article-layout">
+      <article class="article-card">
+        <div class="article-meta">
+          <span>Marketing</span>
+          <span>App Store URL</span>
+          <span>March 26, 2026</span>
         </div>
-      </section>
 
-      <section class="page-section">
-        <p class="section-kicker">Built For</p>
-        <h2>Who it fits</h2>
-        <div class="support-grid">
-          <article class="support-card">
-            <strong>Solo Builders</strong>
-            <p>Capture, evaluate, and execute work without splitting discovery and delivery across multiple apps.</p>
-          </article>
-          <article class="support-card">
-            <strong>Product And Operations Leads</strong>
-            <p>Preserve rationale, research, and recommendation history before the work is approved for delivery.</p>
-          </article>
-          <article class="support-card">
-            <strong>Consultants And Planners</strong>
-            <p>Use a structured planning model for initiatives that need scope, budget, and timeline thinking before kickoff.</p>
-          </article>
-          <article class="support-card">
-            <strong>Local-First Users</strong>
-            <p>Keep planning data on-device in the current version, with local backup and import or export workflows available from the workspace.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="page-section">
-        <p class="section-kicker">URL</p>
-        <h2>App Store ready</h2>
-        <p>
-          Use this page as the App Store Marketing URL and the support page at
-          <a class="inline-link" href="../support/">/support/</a>
-          as the App Store Support URL.
+        <h1 class="article-title">From early signal to executable project.</h1>
+        <p class="article-lede">
+          PocketProject is a local-first iOS workspace for people who need to shape ideas before
+          they commit to execution. It gives pre-project thinking the same structure that most
+          tools only give to finished projects.
         </p>
-        <p class="footer-row">Last updated: March 26, 2026</p>
-      </section>
+
+        <div class="pill-row">
+          <span class="pill">Idea to Project</span>
+          <span class="pill">Local-First</span>
+          <span class="pill">Research + Planning</span>
+          <span class="pill">Task and Timeline Ready</span>
+        </div>
+
+        <div class="article-copy">
+          <section>
+            <h2>Why PocketProject exists</h2>
+            <p>
+              Most project tools assume the project already exists. The practical work that happens
+              earlier, like capturing the original idea, testing assumptions, reviewing research,
+              outlining budget, and preparing a recommendation, is usually scattered across notes,
+              spreadsheets, whiteboards, and task apps.
+            </p>
+            <p>
+              PocketProject keeps that planning path in one place. Instead of jumping from a rough
+              concept straight into execution, it helps work mature through a structured lifecycle:
+              Idea, Candidate Project, and Project.
+            </p>
+          </section>
+
+          <section>
+            <h2>A lifecycle that adds structure gradually</h2>
+            <div class="feature-grid">
+              <article class="feature-card">
+                <strong>Idea</strong>
+                <p>Capture the summary, problem, expected value, design direction, notes, sources, and files before the work is fully formed.</p>
+              </article>
+              <article class="feature-card">
+                <strong>Candidate Project</strong>
+                <p>Review research, define scope, outline rough budget context, identify resources, and prepare a recommendation before approval.</p>
+              </article>
+              <article class="feature-card">
+                <strong>Project</strong>
+                <p>Move approved work into execution with tasks, subtasks, milestones, dependencies, timeline planning, budget items, and manual time tracking.</p>
+              </article>
+              <article class="feature-card">
+                <strong>Promotion With Context</strong>
+                <p>Promotion is explicit, checklist-based, and designed to preserve the notes, evidence, and planning detail already attached to the work.</p>
+              </article>
+            </div>
+          </section>
+
+          <section>
+            <h2>What the current app supports</h2>
+            <div class="support-grid">
+              <article class="support-card">
+                <strong>Planning Context</strong>
+                <p>Research notes, sources, file attachments, draft scope, assumptions, recommendations, and resource planning stay close to the work item.</p>
+              </article>
+              <article class="support-card">
+                <strong>Execution Planning</strong>
+                <p>Projects include hierarchical tasks, milestones, dependency links, execution board views, and lightweight Gantt-style schedule visibility.</p>
+              </article>
+              <article class="support-card">
+                <strong>Financial And Time Tracking</strong>
+                <p>Track budget items, category totals, manual time entries, and summary views directly inside the project workspace.</p>
+              </article>
+              <article class="support-card">
+                <strong>Workspace Operations</strong>
+                <p>Archive and restore records, preview reminders, export backups, and import or export supported planning formats such as Jira CSV and MS Project XML.</p>
+              </article>
+            </div>
+          </section>
+
+          <section>
+            <h2>Who it fits</h2>
+            <ul class="article-list">
+              <li>Solo builders who need one place for early thinking and later execution planning.</li>
+              <li>Product or operations leads who want traceability from the first idea to the final execution workspace.</li>
+              <li>Consultants and planners who need scope, budget, notes, resources, and schedule context before kickoff.</li>
+              <li>Local-first users who prefer on-device planning with backup and export control.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>App Store usage</h2>
+            <p>
+              Use this page as the App Store Marketing URL. For support, troubleshooting, and the
+              primary GitHub Issues contact flow, use
+              <a href="../support/">the support page</a>. For privacy details, use
+              <a href="../privacy/">the privacy page</a>.
+            </p>
+            <p class="footer-note">Last updated: March 26, 2026</p>
+          </section>
+        </div>
+      </article>
+
+      <aside class="aside-stack">
+        <section class="toc-card">
+          <strong>On this page</strong>
+          <ul>
+            <li>Why PocketProject exists</li>
+            <li>Lifecycle structure</li>
+            <li>Current app support</li>
+            <li>Target users</li>
+            <li>App Store usage</li>
+          </ul>
+        </section>
+
+        <section class="notice-card">
+          <strong>Marketing URL</strong>
+          <p>
+            This page is intended for public product context. The support counterpart is
+            <a href="../support/">/support/</a>, and the privacy counterpart is
+            <a href="../privacy/">/privacy/</a>.
+          </p>
+        </section>
+      </aside>
     </main>
   </div>
 </body>
