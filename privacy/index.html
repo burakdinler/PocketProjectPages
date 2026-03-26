@@ -1,175 +1,132 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PocketProject Privacy Policy</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta
     name="description"
-    content="Privacy Policy for PocketProject, covering local data storage, notifications, file imports, exports, and support contact information."
+    content="Privacy Policy for PocketProject, covering local data storage, notifications, file imports, exports, and GitHub-based support contact."
   >
+  <title>PocketProject Privacy Policy</title>
+  <link href="https://getbootstrap.com/docs/5.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <div class="site-shell">
-    <header class="site-header">
-      <nav class="site-nav" aria-label="Primary">
-        <a class="brand-link" href="../">
-          <span class="brand-badge" aria-hidden="true">PP</span>
-          <span class="brand-name">PocketProject</span>
-        </a>
-        <div class="nav-links">
-          <a class="nav-link" href="../marketing/">Marketing</a>
-          <a class="nav-link" href="../support/">Support</a>
-          <a class="button button-secondary" href="https://github.com/burakdinler/PocketProjectPages/issues/new">Open Privacy Issue</a>
-        </div>
+  <div class="col-lg-8 mx-auto p-4 py-md-5 pp-shell">
+    <header class="d-flex flex-wrap align-items-center justify-content-between gap-3 pb-3 mb-5 border-bottom">
+      <a href="../" class="d-flex align-items-center text-body-emphasis text-decoration-none">
+        <span class="fs-4 fw-semibold">PocketProject</span>
+      </a>
+      <nav class="d-flex flex-wrap gap-3">
+        <a class="link-body-emphasis text-decoration-none" href="../marketing/">Marketing</a>
+        <a class="link-body-emphasis text-decoration-none" href="../support/">Support</a>
+        <a class="btn btn-outline-secondary btn-sm" href="https://github.com/burakdinler/PocketProjectPages/issues/new">Open GitHub Issue</a>
       </nav>
     </header>
 
-    <main class="article-layout">
-      <article class="article-card">
-        <div class="article-meta">
-          <span>Privacy Policy</span>
-          <span>Effective March 26, 2026</span>
-          <span>PocketProject</span>
+    <main>
+      <p class="pp-kicker text-primary fw-semibold mb-2">Privacy Policy URL</p>
+      <h1 class="text-body-emphasis">Privacy Policy</h1>
+      <p class="fs-5 text-body-secondary pp-intro">
+        PocketProject is designed as a local-first planning app. In the current build, workspace
+        data stays on your device unless you choose to export, share, or import files yourself.
+      </p>
+
+      <div class="mb-5">
+        <a href="https://github.com/burakdinler/PocketProjectPages/issues/new" class="btn btn-primary btn-lg px-4">
+          Ask a Privacy Question
+        </a>
+      </div>
+
+      <hr class="col-3 col-md-2 mb-5">
+
+      <div class="row g-5">
+        <div class="col-md-6">
+          <h2 class="text-body-emphasis">1. Information you create</h2>
+          <p>
+            PocketProject lets you create and manage planning information such as ideas, candidate
+            projects, projects, tasks, milestones, research notes, sources, budget items, time
+            entries, resources, schedule information, archived records, and attached files or
+            external references that you choose to add.
+          </p>
         </div>
 
-        <h1 class="article-title">Privacy Policy</h1>
-        <p class="article-lede">
-          PocketProject is designed as a local-first planning app. In the current build, your
-          workspace data is stored on your device unless you choose to export, share, or import
-          files yourself.
-        </p>
-
-        <div class="pill-row">
-          <span class="pill">Local-First</span>
-          <span class="pill">No Account Required</span>
-          <span class="pill">No Analytics SDK Detected</span>
-          <span class="pill">GitHub Issues Contact</span>
+        <div class="col-md-6">
+          <h2 class="text-body-emphasis">2. How data is stored</h2>
+          <p>
+            The current version stores workspace data locally on your device using on-device app
+            storage. Imported attachments can also be copied into the app's local file storage when
+            you choose to import them.
+          </p>
+          <p>PocketProject does not currently require account creation or cloud sync to use the app.</p>
         </div>
+      </div>
 
-        <div class="article-copy">
-          <section>
-            <h2>1. Information you create in the app</h2>
+      <section class="pp-section">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <h2 class="text-body-emphasis">3. Notifications</h2>
             <p>
-              PocketProject lets you create and manage planning information such as ideas,
-              candidate projects, projects, tasks, milestones, research notes, sources, budget
-              items, time entries, resources, schedule information, and archived records.
+              PocketProject can request notification permission so it can schedule local reminders
+              for due dates, blocked tasks, and milestone alerts. You can disable reminders inside
+              the app and revoke notification permission through iOS Settings.
             </p>
-            <p>
-              If you add files, imported documents, imported photos, or external references, those
-              items are also associated with your workspace based on your own actions.
-            </p>
-          </section>
+          </div>
 
-          <section>
-            <h2>2. How data is stored</h2>
-            <p>
-              In the current version, PocketProject stores workspace data locally on your device
-              using on-device app storage. Imported attachments can also be copied into the app's
-              local file storage when you choose to import them.
-            </p>
-            <p>
-              PocketProject does not currently require account creation or cloud sync to use the app.
-            </p>
-          </section>
-
-          <section>
-            <h2>3. Notifications</h2>
-            <p>
-              PocketProject can request notification permission so it can schedule reminder
-              notifications for due dates, blocked tasks, and milestone alerts. These reminders are
-              generated from the planning data on your device and scheduled through Apple's local
-              notification system.
-            </p>
-            <p>
-              You can disable reminder settings inside the app and revoke notification permission in
-              iOS Settings at any time.
-            </p>
-          </section>
-
-          <section>
-            <h2>4. Imports, exports, and sharing</h2>
+          <div class="col-md-6">
+            <h2 class="text-body-emphasis">4. Imports, exports, and sharing</h2>
             <p>
               PocketProject can import files you choose, including workspace backups, Jira CSV
-              files, and MS Project XML files. It can also export workspace backups, status
-              reports, Jira CSV files, and MS Project XML files when you ask it to.
+              files, and MS Project XML files. It can also export backups, status reports, Jira
+              CSV files, and MS Project XML files when you ask it to.
             </p>
             <p>
               If you use export or share features, the resulting file or shared content leaves the
-              app only because of your action. The privacy handling of any destination service,
-              file-storage provider, messaging tool, or email client you use is governed by that
-              third party, not this app.
+              app because of your action.
             </p>
-          </section>
+          </div>
+        </div>
+      </section>
 
-          <section>
-            <h2>5. Analytics, advertising, and tracking</h2>
+      <section class="pp-section">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <h2 class="text-body-emphasis">5. Analytics and tracking</h2>
             <p>
               Based on the current build, PocketProject does not include third-party analytics SDKs,
               advertising SDKs, or account-based tracking services. It also does not appear to send
-              workspace data to a remote server as part of its core planning flow.
+              workspace data to a remote server as part of the core planning flow.
             </p>
-          </section>
+          </div>
 
-          <section>
-            <h2>6. External references you add</h2>
-            <p>
-              You may choose to store links or external file references in PocketProject. Those
-              references are created by you and may point to websites or services outside the app.
-              Their privacy practices are governed by the third parties that operate them.
-            </p>
-          </section>
-
-          <section>
-            <h2>7. Your choices</h2>
-            <ul class="article-list">
-              <li>You can control what planning data you enter into the app.</li>
-              <li>You can choose whether to import files or attach external references.</li>
+          <div class="col-md-6">
+            <h2 class="text-body-emphasis">6. Your choices</h2>
+            <ul class="pp-list">
+              <li>You control what planning data you enter into the app.</li>
+              <li>You choose whether to import files or keep external references.</li>
               <li>You can export backups and reports when you want to move or share your data.</li>
-              <li>You can disable notifications or revoke notification permission through iOS.</li>
+              <li>You can disable notifications through the app and iOS settings.</li>
             </ul>
-          </section>
-
-          <section>
-            <h2>8. Contact</h2>
-            <p>
-              For privacy questions and product support, use
-              <a href="../support/">the support page</a> or
-              <a href="https://github.com/burakdinler/PocketProjectPages/issues/new">GitHub Issues</a>.
-            </p>
-            <p class="footer-note">Last updated: March 26, 2026</p>
-          </section>
+          </div>
         </div>
-      </article>
+      </section>
 
-      <aside class="aside-stack">
-        <section class="notice-card">
-          <strong>App Store Privacy URL</strong>
-          <p>This page is intended to be used as the App Store Privacy Policy URL.</p>
-        </section>
-
-        <section class="notice-card">
-          <strong>Privacy contact</strong>
-          <p>
-            Privacy-related questions are handled through
-            <a href="https://github.com/burakdinler/PocketProjectPages/issues/new">GitHub Issues</a>.
-          </p>
-        </section>
-
-        <section class="toc-card">
-          <strong>Privacy topics</strong>
-          <ul>
-            <li>Information you create</li>
-            <li>Local storage</li>
-            <li>Notifications</li>
-            <li>Imports and exports</li>
-            <li>Tracking and analytics</li>
-            <li>Contact</li>
-          </ul>
-        </section>
-      </aside>
+      <section class="pp-section">
+        <h2 class="text-body-emphasis">7. Contact</h2>
+        <p>
+          For privacy questions and product support, use
+          <a class="text-decoration-none" href="../support/">the support page</a>
+          or
+          <a class="text-decoration-none" href="https://github.com/burakdinler/PocketProjectPages/issues/new">GitHub Issues</a>.
+        </p>
+      </section>
     </main>
+
+    <footer class="pt-5 my-5 text-body-secondary border-top">
+      PocketProject Privacy Policy &middot; Effective March 26, 2026
+    </footer>
   </div>
+
+  <script src="https://getbootstrap.com/docs/5.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

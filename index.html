@@ -1,139 +1,104 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PocketProject</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta
     name="description"
     content="PocketProject is a local-first iOS planning workspace for turning ideas into candidate projects and executable projects."
   >
+  <title>PocketProject</title>
+  <link href="https://getbootstrap.com/docs/5.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="site-shell">
-    <header class="site-header">
-      <nav class="site-nav" aria-label="Primary">
-        <a class="brand-link" href="./">
-          <span class="brand-badge" aria-hidden="true">PP</span>
-          <span class="brand-name">PocketProject</span>
-        </a>
-        <div class="nav-links">
-          <a class="nav-link" href="marketing/">Marketing</a>
-          <a class="nav-link" href="support/">Support</a>
-          <a class="nav-link" href="privacy/">Privacy</a>
-          <a class="button button-secondary" href="https://github.com/burakdinler/PocketProjectPages">GitHub</a>
-        </div>
+  <div class="col-lg-8 mx-auto p-4 py-md-5 pp-shell">
+    <header class="d-flex flex-wrap align-items-center justify-content-between gap-3 pb-3 mb-5 border-bottom">
+      <a href="./" class="d-flex align-items-center text-body-emphasis text-decoration-none">
+        <span class="fs-4 fw-semibold">PocketProject</span>
+      </a>
+      <nav class="d-flex flex-wrap gap-3">
+        <a class="link-body-emphasis text-decoration-none" href="marketing/">Marketing</a>
+        <a class="link-body-emphasis text-decoration-none" href="support/">Support</a>
+        <a class="link-body-emphasis text-decoration-none" href="privacy/">Privacy</a>
+        <a class="btn btn-outline-secondary btn-sm" href="https://github.com/burakdinler/PocketProjectPages">GitHub</a>
       </nav>
     </header>
 
-    <main class="home-main">
-      <section class="hero-block">
-        <div class="hero-grid">
-          <div>
-            <p class="eyebrow">Planning Before Execution</p>
-            <h1 class="display-title">Plan work before it becomes a project.</h1>
-            <p class="lede">
-              PocketProject is an iOS-first, local-first workspace for moving work through a
-              structured maturity path: Idea, Candidate Project, and Project.
-            </p>
-            <div class="action-row">
-              <a class="button button-primary" href="marketing/">Open Marketing URL</a>
-              <a class="button button-secondary" href="support/">Open Support URL</a>
-            </div>
-            <div class="meta-row">
-              <span class="meta-chip">App Store Ready URLs</span>
-              <span class="meta-chip">Local-First</span>
-              <span class="meta-chip">iOS Planning Workspace</span>
-            </div>
-          </div>
+    <main>
+      <p class="pp-kicker text-primary fw-semibold mb-2">App Store Ready Site</p>
+      <h1 class="text-body-emphasis">Plan work before it becomes a project.</h1>
+      <p class="fs-5 text-body-secondary pp-intro">
+        PocketProject is an iOS-first, local-first workspace for moving work through a structured
+        maturity path: Idea, Candidate Project, and Project. This site hosts the public URLs for
+        App Store support, marketing, and privacy policy pages.
+      </p>
 
-          <aside class="hero-side" aria-label="Lifecycle summary">
-            <div class="stage-list">
-              <article class="stage-item">
-                <span>Stage 01</span>
-                <strong>Idea</strong>
-                <p>Capture the problem, expected value, design direction, notes, sources, and files.</p>
-              </article>
-              <article class="stage-item">
-                <span>Stage 02</span>
-                <strong>Candidate Project</strong>
-                <p>Review research, define scope, outline budget, identify resources, and prepare a recommendation.</p>
-              </article>
-              <article class="stage-item">
-                <span>Stage 03</span>
-                <strong>Project</strong>
-                <p>Plan tasks, milestones, dependencies, budget, time, reports, and a lightweight timeline.</p>
-              </article>
-            </div>
-          </aside>
+      <div class="mb-5">
+        <a href="marketing/" class="btn btn-primary btn-lg px-4 me-2">Open Marketing URL</a>
+        <a href="support/" class="btn btn-outline-secondary btn-lg px-4 me-2">Open Support URL</a>
+        <a href="privacy/" class="btn btn-outline-secondary btn-lg px-4">Open Privacy URL</a>
+      </div>
+
+      <hr class="col-3 col-md-2 mb-5">
+
+      <div class="row g-5">
+        <div class="col-md-6">
+          <h2 class="text-body-emphasis">Public URLs</h2>
+          <p>Use these pages directly in App Store Connect.</p>
+          <ul class="list-unstyled ps-0 pp-list">
+            <li><a class="text-decoration-none" href="support/">Support URL: /support/</a></li>
+            <li><a class="text-decoration-none" href="marketing/">Marketing URL: /marketing/</a></li>
+            <li><a class="text-decoration-none" href="privacy/">Privacy Policy URL: /privacy/</a></li>
+          </ul>
         </div>
-      </section>
 
-      <section class="home-grid" aria-label="Featured pages">
-        <article class="home-card">
-          <div class="meta-row">
-            <span class="meta-chip">Marketing URL</span>
-            <span class="meta-chip">Featured Page</span>
+        <div class="col-md-6">
+          <h2 class="text-body-emphasis">Current scope</h2>
+          <p>The current app is centered on structured planning before execution.</p>
+          <ul class="pp-list">
+            <li>Lifecycle flow from Idea to Candidate Project to Project</li>
+            <li>Research notes, sources, files, tasks, milestones, and dependencies</li>
+            <li>Budget, manual time tracking, reporting, archive, and reminders</li>
+            <li>Local backups plus Jira CSV and MS Project XML import or export</li>
+          </ul>
+        </div>
+      </div>
+
+      <section class="pp-section">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <h2 class="text-body-emphasis">Lifecycle</h2>
+            <p class="text-body-secondary">PocketProject keeps early planning and execution context in one place.</p>
+            <ul class="pp-list">
+              <li><strong>Idea:</strong> capture the problem, value, design direction, notes, sources, and files.</li>
+              <li><strong>Candidate Project:</strong> review research, scope, budget context, resources, and recommendation.</li>
+              <li><strong>Project:</strong> plan tasks, milestones, dependencies, timeline, budget, and time.</li>
+            </ul>
           </div>
-          <h2>Product positioning, feature story, and App Store-facing overview.</h2>
-          <p>
-            Use the marketing page when you need a clean public explanation of what PocketProject
-            is, what makes it different, and who it fits.
-          </p>
-          <a class="card-link" href="marketing/">Visit /marketing/</a>
-        </article>
 
-        <article class="home-card">
-          <div class="meta-row">
-            <span class="meta-chip">Support URL</span>
-            <span class="meta-chip">GitHub Issues First</span>
+          <div class="col-md-6">
+            <h2 class="text-body-emphasis">Support path</h2>
+            <p class="text-body-secondary">
+              Support requests and privacy-related questions are handled through GitHub Issues in the
+              Pages repository.
+            </p>
+            <a class="btn btn-outline-primary" href="https://github.com/burakdinler/PocketProjectPages/issues/new">
+              Open GitHub Issue
+            </a>
           </div>
-          <h2>Support guidance, troubleshooting notes, and GitHub-based issue intake.</h2>
-          <p>
-            Use the support page for GitHub issue intake, FAQ-style answers, troubleshooting steps,
-            and the public support flow for the current build.
-          </p>
-          <a class="card-link" href="support/">Visit /support/</a>
-        </article>
-
-        <article class="home-card">
-          <div class="meta-row">
-            <span class="meta-chip">Privacy Policy URL</span>
-            <span class="meta-chip">Local-First Scope</span>
-          </div>
-          <h2>Privacy details for on-device storage, notifications, and user-controlled exports.</h2>
-          <p>
-            Use the privacy page as the App Store Privacy Policy URL. It documents the current
-            build's local-first behavior, notification usage, imported files, backups, and contact
-            path through GitHub Issues.
-          </p>
-          <a class="card-link" href="privacy/">Visit /privacy/</a>
-        </article>
-      </section>
-
-      <section class="stats-grid" aria-label="Product snapshot">
-        <article class="home-stat">
-          <span class="stat-label">Lifecycle</span>
-          <span class="stat-value">3 Stages</span>
-          <p>Idea, Candidate Project, and Project keep discovery and execution connected.</p>
-        </article>
-        <article class="home-stat">
-          <span class="stat-label">Planning Scope</span>
-          <span class="stat-value">End To End</span>
-          <p>Research, notes, files, tasks, dependencies, budget, time, archive, and reporting.</p>
-        </article>
-        <article class="home-stat">
-          <span class="stat-label">Support Path</span>
-          <span class="stat-value">GitHub Issues</span>
-          <p>Public issue tracking is the support path for support requests and privacy questions.</p>
-        </article>
+        </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <p>Use <a href="support/">/support/</a> as the App Store Support URL, <a href="marketing/">/marketing/</a> as the App Store Marketing URL, and <a href="privacy/">/privacy/</a> as the App Store Privacy Policy URL.</p>
+    <footer class="pt-5 my-5 text-body-secondary border-top">
+      PocketProject Pages &middot;
+      <a href="support/" class="text-decoration-none">Support</a> &middot;
+      <a href="marketing/" class="text-decoration-none">Marketing</a> &middot;
+      <a href="privacy/" class="text-decoration-none">Privacy</a>
     </footer>
   </div>
+
+  <script src="https://getbootstrap.com/docs/5.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -1,163 +1,117 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PocketProject Support</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta
     name="description"
     content="Support information for PocketProject, including help topics, troubleshooting guidance, and GitHub issue intake."
   >
+  <title>PocketProject Support</title>
+  <link href="https://getbootstrap.com/docs/5.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <div class="site-shell">
-    <header class="site-header">
-      <nav class="site-nav" aria-label="Primary">
-        <a class="brand-link" href="../">
-          <span class="brand-badge" aria-hidden="true">PP</span>
-          <span class="brand-name">PocketProject</span>
-        </a>
-        <div class="nav-links">
-          <a class="nav-link" href="../marketing/">Marketing</a>
-          <a class="nav-link" href="../privacy/">Privacy</a>
-          <a class="button button-primary" href="https://github.com/burakdinler/PocketProjectPages/issues/new">Open GitHub Issue</a>
-        </div>
+  <div class="col-lg-8 mx-auto p-4 py-md-5 pp-shell">
+    <header class="d-flex flex-wrap align-items-center justify-content-between gap-3 pb-3 mb-5 border-bottom">
+      <a href="../" class="d-flex align-items-center text-body-emphasis text-decoration-none">
+        <span class="fs-4 fw-semibold">PocketProject</span>
+      </a>
+      <nav class="d-flex flex-wrap gap-3">
+        <a class="link-body-emphasis text-decoration-none" href="../marketing/">Marketing</a>
+        <a class="link-body-emphasis text-decoration-none" href="../privacy/">Privacy</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/burakdinler/PocketProjectPages/issues/new">Open GitHub Issue</a>
       </nav>
     </header>
 
-    <main class="article-layout">
-      <article class="article-card">
-        <div class="article-meta">
-          <span>Support</span>
-          <span>GitHub Issues First</span>
-          <span>March 26, 2026</span>
-        </div>
+    <main>
+      <p class="pp-kicker text-primary fw-semibold mb-2">Support URL</p>
+      <h1 class="text-body-emphasis">Support for the planning workflow, not just the finished project.</h1>
+      <p class="fs-5 text-body-secondary pp-intro">
+        PocketProject is a local-first iOS planning app built around a structured lifecycle:
+        Idea, Candidate Project, and Project. This page is the public support destination for
+        troubleshooting, issue intake, and privacy-related questions.
+      </p>
 
-        <h1 class="article-title">Support for the planning workflow, not just the finished project.</h1>
-        <p class="article-lede">
-          PocketProject is a local-first iOS planning app built around a structured lifecycle:
-          Idea, Candidate Project, and Project. This page is the public support destination for
-          troubleshooting, issue intake, and direct contact.
-        </p>
+      <div class="mb-5">
+        <a href="https://github.com/burakdinler/PocketProjectPages/issues/new" class="btn btn-primary btn-lg px-4">
+          Open GitHub Issue
+        </a>
+      </div>
 
-        <div class="pill-row">
-          <span class="pill">Primary: GitHub Issues</span>
-          <span class="pill">Local-First Data</span>
-        </div>
+      <hr class="col-3 col-md-2 mb-5">
 
-        <div class="article-copy">
-          <section>
-            <h2>How to get help</h2>
-            <p>
-              The support path is
-              <a href="https://github.com/burakdinler/PocketProjectPages/issues/new">GitHub Issues</a>.
-              That path is best for bug reports, broken lifecycle flows, export or import problems,
-              timeline issues, and feature requests because it keeps the support conversation public
-              and trackable.
-            </p>
-          </section>
-
-          <section>
-            <h2>What the app currently covers</h2>
-            <div class="support-grid">
-              <article class="support-card">
-                <strong>Lifecycle Planning</strong>
-                <p>Create ideas, mark readiness, promote them to candidate projects, and move approved work into active projects without losing context.</p>
-              </article>
-              <article class="support-card">
-                <strong>Research Context</strong>
-                <p>Attach research notes, sources, files, scope details, recommendations, and resource planning information across the lifecycle.</p>
-              </article>
-              <article class="support-card">
-                <strong>Execution Detail</strong>
-                <p>Track tasks, subtasks, milestones, dependencies, schedule dates, budget items, and manual time entries inside the project workspace.</p>
-              </article>
-              <article class="support-card">
-                <strong>Workspace Tools</strong>
-                <p>Use archive and restore flows, reminders, planner previews, local backups, and Jira CSV or MS Project XML import and export support.</p>
-              </article>
-            </div>
-          </section>
-
-          <section>
-            <h2>Common questions</h2>
-            <div class="faq-grid">
-              <article class="faq-card">
-                <strong>Where is my data stored?</strong>
-                <p>The current version is local-first. Workspace data is stored on-device unless you explicitly export a backup or an external file.</p>
-              </article>
-              <article class="faq-card">
-                <strong>Why can I not promote an item?</strong>
-                <p>Ideas and candidate projects must complete their promotion checklist before they can move to the next lifecycle stage.</p>
-              </article>
-              <article class="faq-card">
-                <strong>How do I restore archived records?</strong>
-                <p>Open the Archive area from the main app navigation or Workspace settings, then restore the archived item before editing or promoting it again.</p>
-              </article>
-              <article class="faq-card">
-                <strong>What import and export formats are supported?</strong>
-                <p>The current build supports workspace backup export or import, Jira CSV import or export, and MS Project XML import or export.</p>
-              </article>
-            </div>
-          </section>
-
-          <section>
-            <h2>Troubleshooting before filing an issue</h2>
-            <ul class="article-list">
-              <li>For reminder problems, check the notification toggles in Workspace settings, confirm iOS notification permission, then run the sync action again.</li>
-              <li>For archive-related edit restrictions, restore the record first. Archived ideas, candidate projects, projects, and related records are intentionally read-only.</li>
-              <li>For dependency or timeline gaps, confirm the linked tasks have planned schedule dates. Ordering cues rely on schedule data.</li>
-              <li>Before major workspace changes, export a workspace backup so you can recover planning data if needed.</li>
-            </ul>
-          </section>
-
-          <section>
-            <h2>What to include in a support request</h2>
-            <ul class="article-list">
-              <li>What you were trying to do in the app.</li>
-              <li>Which lifecycle stage or screen the issue happened in.</li>
-              <li>What you expected to happen and what happened instead.</li>
-              <li>Whether the problem involved reminders, archive behavior, imports, exports, timeline planning, or promotion flows.</li>
-            </ul>
-            <p>
-              For data-handling details and the public privacy statement, see
-              <a href="../privacy/">the privacy page</a>.
-            </p>
-            <p class="footer-note">Last updated: March 26, 2026</p>
-          </section>
-        </div>
-      </article>
-
-      <aside class="aside-stack">
-        <section class="notice-card">
-          <strong>Primary support path</strong>
+      <div class="row g-5">
+        <div class="col-md-6">
+          <h2 class="text-body-emphasis">How to get help</h2>
           <p>
-            Open a tracked request with
-            <a href="https://github.com/burakdinler/PocketProjectPages/issues/new">GitHub Issues</a>.
+            GitHub Issues is the support path for the current build. It is the best place for bug
+            reports, broken lifecycle flows, import or export problems, privacy questions, and
+            feature requests.
           </p>
-        </section>
-
-        <section class="notice-card">
-          <strong>Direct contact</strong>
           <p>
-            Support requests and privacy questions are handled through
-            <a href="https://github.com/burakdinler/PocketProjectPages/issues/new">GitHub Issues</a>.
+            Open requests here:
+            <a class="text-decoration-none" href="https://github.com/burakdinler/PocketProjectPages/issues/new">
+              github.com/burakdinler/PocketProjectPages/issues/new
+            </a>
           </p>
-        </section>
+        </div>
 
-        <section class="toc-card">
-          <strong>Support page sections</strong>
-          <ul>
-            <li>How to get help</li>
-            <li>Current support scope</li>
-            <li>Common questions</li>
-            <li>Troubleshooting</li>
-            <li>What to include in a request</li>
+        <div class="col-md-6">
+          <h2 class="text-body-emphasis">What the app currently covers</h2>
+          <ul class="pp-list">
+            <li>Lifecycle planning from Idea to Candidate Project to Project</li>
+            <li>Research notes, sources, files, scope, recommendation, and resources</li>
+            <li>Tasks, subtasks, milestones, dependencies, schedule planning, and timeline views</li>
+            <li>Budget, time tracking, reminders, archive behavior, and reporting</li>
           </ul>
-        </section>
-      </aside>
+        </div>
+      </div>
+
+      <section class="pp-section">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <h2 class="text-body-emphasis">Common questions</h2>
+            <ul class="pp-list">
+              <li><strong>Where is data stored?</strong> The current version is local-first and stores workspace data on-device unless you explicitly export or share it.</li>
+              <li><strong>Why can I not promote an item?</strong> Ideas and candidate projects must complete their promotion checklist before moving forward.</li>
+              <li><strong>How do I restore archived records?</strong> Open the Archive area from the app or Workspace settings, then restore the archived item before editing it again.</li>
+              <li><strong>What formats are supported?</strong> Workspace backup, Jira CSV, and MS Project XML import or export are currently supported.</li>
+            </ul>
+          </div>
+
+          <div class="col-md-6">
+            <h2 class="text-body-emphasis">Before filing an issue</h2>
+            <ul class="pp-list">
+              <li>Confirm notification permission and reminder settings if the issue involves reminders.</li>
+              <li>Restore archived records before trying to edit or promote them.</li>
+              <li>Add planned dates when troubleshooting dependency or timeline gaps.</li>
+              <li>Export a workspace backup before making major changes.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="pp-section">
+        <h2 class="text-body-emphasis">What to include in a request</h2>
+        <ul class="pp-list">
+          <li>What you were trying to do</li>
+          <li>Which lifecycle stage or screen the issue happened in</li>
+          <li>What you expected to happen and what happened instead</li>
+          <li>Whether the issue involved reminders, archive behavior, imports, exports, timeline planning, or promotion flows</li>
+        </ul>
+        <p class="mt-4">
+          For data-handling details, see
+          <a class="text-decoration-none" href="../privacy/">the privacy page</a>.
+        </p>
+      </section>
     </main>
+
+    <footer class="pt-5 my-5 text-body-secondary border-top">
+      PocketProject Support &middot; Last updated March 26, 2026
+    </footer>
   </div>
+
+  <script src="https://getbootstrap.com/docs/5.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
